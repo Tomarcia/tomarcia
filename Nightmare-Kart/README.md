@@ -8,9 +8,3 @@ Obtenha o jogo pelos canais oficiais:
 
 - [Nightmare Kart no itch.io](https://b0tster.itch.io/nmkart)
 - [Nightmare Kart na Steam](https://store.steampowered.com/app/2930160/Nightmare_Kart/)
-
-## Versões e arquivos
-
-As compilações instaláveis de Switch ficam fora deste repositório. Não publicamos pacotes NSP, arquivos do jogo nem código extraído. Na pasta CARAFE conferida não encontrei fontes ou patches separáveis; por isso, este repositório contém apenas documentação de acompanhamento.
-
-Quando houver alterações próprias prontas para compartilhar, organize-as em patches/ e registre em versions.md o número da versão, as mudanças e o resultado dos testes. Inclua somente arquivos criados pelo projeto e autorizados para redistribuição.
